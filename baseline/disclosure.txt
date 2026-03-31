@@ -1,0 +1,1 @@
+Idea of complete Linear Model is from  Kushagra's Linear Ball prediction project, however its pretty simple and we are using our own detections module, just using  the logic for linear interpolation.
